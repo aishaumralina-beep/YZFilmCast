@@ -1,0 +1,6 @@
+aiogram==3.34.0
+fastapi
+uvicorn
+sqlalchemy
+asyncpg
+python-dotenv
